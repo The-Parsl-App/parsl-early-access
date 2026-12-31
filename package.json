@@ -1,0 +1,10 @@
+{
+  "name": "parsl-site",
+  "version": "1.0.0",
+  "description": "parsl.app: Parsl Ops early access site",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "@vercel/blob": "^3.0.1"
+  }
+}

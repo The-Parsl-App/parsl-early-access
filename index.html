@@ -3,79 +3,20 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Parsl Ops: every building, one place</title>
-<link rel="icon" type="image/png" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAEAAAABACAYAAACqaXHeAAAUSUlEQVR42u1ba5QcZZl+nq96eqZ7JjPpqp5MAsGICLoSEOXiikq4CCLg7aCABxfRuAoKoh5c8bYsXjhR2ZWLN9wFWQUFWQQRYlAuGhUFRAFBQYkQCEkm01U9PZPpmu6u+t79wVvjR6VnknBTz26fUyed6bp87/O9l+e9FPB//MO/0jO5Dc8W5/i7BoAAjH63T1IgzwHF/j0A4Aqduj/4vj9ojBkBsIOIVERkPsmSnp+QHLfW1j3PG43j+LHNmzfXZrn30wIGnyHBZ4RetGhRtdPp7CsiLwfwEgA7i4gPYB7JnlnWkAKYEpEGgIdJ3kfyV51O57ZGo/Fn5zyj16d/CwB4zkIKlUrlEGPMW0TkVQB2IFkg2RGRRM+zOZ8gjomI/q0HQB+AIgARkZDkXSKyyvO868fGxtbMBvyzCUAmgAXQ6/v+cSSXi8jeJPsAdBxhM5A6ABIAiYgkJNsqbK/zb0HPaZKcxuMI9AIoA+gRkU0AbiZ5SRiGNzkage0xDT5du16pVI4geZYxZh9dbCgiYwA2khwVkUcAPAJg1BgzmqZp3fO86U6nkxhjkkKhUEzTtKg+YUcAu5LcG8BeABarVkwqKJl2DIhIYoy5yVp7QRRFN3bRxmcMAA9AOjw8vDBN03ONMceKyDoAPxSRW40x90xPTz+yefPm8KmEskqlMgTgcGPMMQAOVpNoOGZDAPPURK4h+akwDB9wZJOnG4AZlfd9/1AA/w3AkPx0oVC4cnR0dFOXa4xzndFdtI6Ae5B8CYAXkFwoIh6AURH5dU9Pzw82bdo0qufuT/IMkocBaAJoO7tNAEMiUgfwuSiKznWebZ8uAFzhTyF5AYCrC4XCSY7gXo7IZN9dtTRBEBwE4I0AlgFYorYtXZzjqIh8u6en59/1GfR9/x0kPwVgvppFQa9J1GEOAbiq0+mcPDExEc0FAp+k8CuMMR+x1n4tiqKTM8+vAsocTrJQqVTeTPJkAHuTLAKIAbScXcyzwUygP5I8vVarrVRt2IPkxSSXAhh3QBC9VyAidydJctzExMSa2UDg9gofBMG5JE+z1l4aRdEJzu92LidZrVaPFJEzAOyrOzWl13hbWYcASEmW1TTOCcPwswA61Wp1kYhcAWA/AHUHBGikqQBYY609ol6vP9INBG6j8AZAGgTBf5D8oLX2ThE5pF6vN+ZQLw9AOjIysiBJkhUAjtPzNueY4rZ+smcEIrISwHujKFqn979ao8WkY4IZCAGA1aVS6fXr1q1r5fMLb1u9fRAEZwP4EIAJksujKHpAf7NzRIhXpml6pXrvcVV15hIdlwDNlSRlv20muQfJo0ql0q9rtdofBwcHb07T9E0kh5wwma1jM4A9O51OHMfxav2bbKsGZMK/B8AX9fz/CsPw1DlirQcgrVarx4nIV0gWAEyq+vbp4Tm26jkmNK2HbGVzEpL9ItIC8K4wDL+vEel7JOOcXALAE5Fpa+3+4+Pja12tneshRm3+QAAXqzpFIrI8juPJWWJsQQE7CcDXALRINq2180gOKE/4kTHmWwC+Y629CsBKkreJyBjJAQA7KEgtXaSZZW0Zezy6r6/voXq9fm2pVKqQPFD9i3E2uUNyged5481mc7WTTM2qAQaABEGwSERuIVkFMABgRRiGZ86y+x6A1Pf9E0leqCpv1QZ/T/JLxWLx6vXr14dzgV6pVPY3xrxXRI5S7ZlweEQ3v1AQkR4ReUu9Xr8lCILfKnOcdqmxiJRJ3huG4TLdTAAQbkX1vw3g6Mx+ReTlURSt7+L1PQBppVI5nOSVqoZW4/TXrLVnqsN0Gd5SY8wBAPYGsJP++WEAV4RheFO1Wn2piJyt/mNCATezgFAE0LHW7kNyP5KXA6jlNFwA9JB8da1WuzPTcDOH8P8E4M0kxwBUROT6KIoe6yK8AZAuWLDgecaYC0lmLG9IRM4Iw/AD9Xp9ItvBarW6LAiCK40xNwM4D8DbALxSjxMBrPJ9/yaSE2EYHi4iH9LFl9XBddPWaU2vL/F9/wcAfg2gP7dOC6BfRPZz/Z+Zxe53EJGzAGwWkYKItI0xl3fx0tn3QpIk5wEYIdkEMF9EPqJ0tAhA5s2b51er1QtF5DoAr9NrawAi3eEJ/V4jub+19tYgCI6PouhLInKUasf8WUAoAKiTPGh8fPxtIvLVLgBAk7SleYG7EY8Pk9yJZCwiZQD39/f339alCmOUGZ5A8rUkx0RkAYAVURSdr8K3gyB4YbFYvFFEliuHj1QQT8/pccKjp8mOB+CiIAjOjqLoNhE5XER+BcCfA4SGtfbDJO9TwHodR505w91cLfa67P4LAZybhSOSgwCu2Lhx48pc3CcAWbhw4XCapt8gCWVe39Mw2aNsbVcA1wF4HsmaXjeQZXAapxMRmafPsiqg6BoOK5fLz42i6NJisfh9kv+oQjRzG0gAbZLPEZHb9fvLcucRAEul0rfiOG4BoOmiIu9X7p04SP1itkjR6XTeQXKJgvNAp9N5Xwbm0NDQfGvtZQB2IlkXkaKCdJ+InC4ih3qet8wYs8wYcySAFSKyQXc58/ybAJzg+/43G43GRJIkxwD4DYDBLpEoyzQPm2XNiYjMN8YszAApuLtfrVZ3tdYerfboKYGI0jS9Kxf3qUxvwFr71kxbrLUnafbVA6Djed7HSe5NcoOIlESkh+QnBwYGzl+7du10bnFrAKxetGjRee12+wMATtG/TwMYI/k23/c3RFH0kSAIlgO4EUApl0RRK0h7W2svITmq59hszaplIwD+6GoAAcBaexxJX+Ok6IIfbTQaj+UAMKotB4rIrgB6ReSL9Xr9l1lIqlQqS0m+E0BNRHpFpGiM+ecwDD+vwhf0PtnhAfA2bNhQC8PwEyJyDICGVoypIJxarVaPDMPwfpLnqBnZnBl0ACzQ9T+ofsA66y8A2HGLquqSJUv6ALxBROJMvTVdfURZl8kzP2vtazVLu8/zvHNdiknyeACDGhbnATitVqtd4Ti8LFxmR+rsZiGKoh9Za4/SAkcmhBWRTyxevLhkrb0YwJ+UNUo+3JHsB/D73O8ZLX5OBliGPqampvY1xuymJMY4AG3MhbwZwEju87is/M7Y2NhmxwZ7SR6sYbQqIudHUXSxot/ZSplK9B499Xr9dyTfJyI9eu/NIvLiVqu1LIqiCQBXa7hL89xfNef+bpFOIxUAyAzFFJFDRKS0Rb78uB1tkUJPTk7uLCI7A2iIyGqXHwwPD+8kIovVNG71ff+TT6Js3QHg1Wq16wHcokQnJVmw1r5Gn3ejiEzPli8YY9Z0811qIjMAZIvaTx/qFhOpDnELAIwxu2j6OQ5gvbur1trnqJduGmNOf/DBB900eLtrkCSvV9PJyl4vBCBJktwNYF0u3kPNN7HW1hzzheMIh10AZHBw0BeRXXInw/HCWwBgrd0lq8CICHNmMmiMGQBws8O7n2z3Rqy1dwNoakqdqk8pNBqNOsk1Gdt0HWGappHneWEuKco2dp4LAIwxi0kuyGlABn+hi42CZJA5HDeuuoCIyL1PsvqDnOo+puywkG+YisjvVTvc5kvTGPOwkqy89ok2WHpmwhnJHXLhYobpWWsHZlncoAI2ICIvcoHzPG9K71t8ii3uDOxxEWk6YGaCwRjzp5yX7wGwvlQqPUJSumyqJVkcGRkpzgBgjAkU3W4LHdlay5rkK3KCjopIW0R2395WVdcHeZ4lObPDIrLG8TcPi0jbCcF9InLXunXr4iRJCl02FQC8TqfjuRpQ6hbnVV0WztFhMVrWfqU2ODoAMD09vQ7AYyT3XbBgwchT7UJ5nldyNJQAbndMtE4yddTcAPjxLM/MZEh7enpSbMU2s+Tiuaod1r2hpr1GG5fPI3lIlpVNTk5GInIfyR2TJHntNtT45irLsdVq7QqgmuUGInKzA07b2eVeAOs8z1ul2uGp43xCSBGR9ujoaGsGAGvteK6aOgMAgJ1831+Yq8xCGZpx7Opdbqub5M91YacEQTBvjorO1kryYow5Sj19v4hcW6/XH82cmLXWZZYDIrJybGxsowo7oH7IOiptdPOSGQA8z9uofXt24dVVY8xe7oL0RqMAUkV4AsBBQRC83nE637fWjpHcQ0S+4Kift42C9wBIKpXKUhE5UdPaCZLn5zRx2GGKk9ba/3R+W+SQO7feMDpDlgCg0+k86oQZydfRrLXLutCsP4tIJixJdgCc5fv+IABowvJTLWGf4Pv+FxzO7+lhuiVE+tyO1g0v0zmDQQCfdzq/2Ua8iKSnv18zPj5+d6YdJF9AcotkSETWPgGA8fHxdSQf6sKojCZHBy9evLjk9v6stQ+SDLPkRkSmALwIwArHGZ2jqtYgeWoQBFdVKpXdncTHdkuIFi1aVPV9/zRjzCqt8JZE5PowDM/LzwdZaw/U/0ckV+Ri/iu6pMtijLnfDWUegLRcLu+indon1NRJtknulKbp7c1m88HstziOJ8vl8hEAdnba1E2S+5fL5TCO4zviOF5fKpWKJF9HciOAPUm+tVwu79bX11ceGBjo7e/vL5fL5eG+vr7nl0qlV5dKpZPTNP00ybfofQdE5N52u31su93enCvF7UfyDE2IPhOG4XXZZMnw8PBCEfk3R6PcJu05cRyvh8usROQHJE+ZxUYpIm8HsNLZ3RTALwEc6DQwDIAJEflcpVKJ6vX6FVEUrfB9f1et/m7Qc04wxpwgIrGITKlj6ldHB92ECMAwybuSJDlWp8VMLuM7S/sON4RheIHrZK21b9K8P3JKeX0AHi4Wi/flkyFGUXQ7gNu6pJeZk3uN7/v75bo11+piPbdLTLJjjPm67/vLAbSjKHo7yXNEZEBLYlNOr7BXp8U6yikStedeEbmo3W4f1mg0HnJqF1Zrl+cAOBTAWpLvdyhvOjIy0g/g3ZopusldSUR+vmHDhqxOOBMjPQC2XC5PAji2SwJhFZid4jj+TqZOcRxvKJfLBwF4vrOALOW0JN/U398/f2ho6GebNm1aWSqVbiZptLw9qPfMPHhTGeRvAFxmrf1YvV6/qNVqxQ7XtyMjI/29vb3nkXw3gHaapsujKPqlswm2r69vOYATSTZyGt0D4Mw4jv88U/TJFzl937+G5Gt0h9yLU929d4ZheJlT8n4dgO86pWzkJkQqAO601p5Vr9dXAcCSJUv64jjezVpbERFjrW15njcmIhvDMJycZfQOw8PDh1lrzwTwUnVQH63Vauc6di7Dw8Mj1tpfaGE1i1JZa+yeMAwPVt+CbgBYDT0/cXaeuXrahLX2AB04KGgPcZV63IkuPiQjKARws4hcaq39caPRqG8LE9IhrFepDzlYS2z9OijxMce+sxmGr2uHKcyNzgQA3qGbNwMsZ2ltv1tEvqydm0JOC4YA/CQMw9dn5SsdXlqVzfN1ua91MkiIyKMk79aa3QNaMo+VWpettVWSu4nIP5DcU51ZogMQVQBfCcPwtC7CvwHA5U5DNVvzAIDfDAwMHLZ27drWEzLN2XqDvu9/Ve1s1KnGZGhWAXw5DMMPZCVw3/c/RvIzWkPsmWVDU4ezl5zqcqKEiQq455wfk2yKSJ+Wxc6u1WpnOXwgG93ZAcBqXVsr1xkeMMYcUavVfpo3q9loqdlxxx1/PD09vRSPz/e6oydGvfiy/v5+NpvNWwD0xHH8s3K5vBjAAU4ZjV2SmyzyxNmhXCObIJ1WPjGlnN1T9R0jeWqtVvtyLnM1AFAul78BYJ/cWjsAFpA8JwzDi7u19Wfl5VEUJYODg9elaboXyRd3AaEJ4NByudyO4/hnAEwcxyvL5fI8AMu0VdaaZfSFDhguQcnOLaraDqlzvcRa+54oim7NteeygYwzAJysMb+Qmw+6MQzDk2YrzMw5ITI1NdUeHBy81lq7u/bxJ3PCTAM4qlwu98ZxfBMAG8fxDf39/Q+KyJ7a9y864zAWW74I4anJ9OvRKyKTJO8geWGhUPiXsbGxy6enpydyO1gAkPi+fzSA80i6DjjRUPsAyWOazWZjtqLs1ooUWZWlNwiCrwB4u6IsOU7uA/hmsVh8v5IMaFL0ZpJHAnix7kaf+0y1/UmSkXZx/gDgjjRN72w0Gg/nNsp92aIAIKlWq8tE5CqHe9AZj/tTkiRvcEjUkx6UnLnY9/2PAvi4hqI4H2ZE5Bc6vvYH9wYLFy4c7nQ6z7XWDnueN0+TrCmSDRHZKCIbtNHRbTwv35IvaOR5uTHmu1rhbTkgBADuTJLkrQrinIPT2z0oWa1WjxKR8zQ01Z0pr0RtNhKRM6Moushd8HbMIwLd3waZ8eo6dHmxRpNp5znzAVyZJMl7lWdsdWp8e8pUAsBrNpsPFIvFa0nuQnIv/GX2v6CL6SP5xlKptHe5XF4Tx/E6Z4EFPHFo2uSIVrcXpYyjhVKtVj8oIhfoddlI3JBOpJ0ZhuHprVZrGlsZkt5eDUA3eur7/qlqEvNVG9yEZUgjxTUkv1Sr1X7bRahuArtOdsbulaF+CsCR+ixRYmVE5AZr7b+Oj4/fg20ck38qAMBdfKVS2Z3kZ0keoSM1Tef3rFIzAeAmEfmfnp6e1bOM1Hf9qODLReRY7e1PKbipiNxG8vwwDK/pljs8kwBsoQ1BEBwvIqeTXCoi00piLEmrNbt5+rxHReQOALeTvAfAY8aYRrvdbvX29hattUMisgPJl+j7Rq8AMIy/vHoTishqY8yltVrth12KHXg2AXiCNmj19wQAx4vInlqPa6uXbjszfSUFryUim3VXrVZw5wOoKJGCtXYKwKMkfwfgpiRJbugSIv/23hoLguAAAK8WkZdpb2FQZ/3yg1aZs2qJSJNkHcAjIvKQTnvd12q17s29P/iUX5d7JgBwBXrCwkZGRhZYaxelaTqsneMiAFpr28aYaTw+AT6epmlNByQnZ2uS4Gl+e/RZf3N0OzUK+WjwTCz02fhsywvT+XeM/v/zbHz+F+NLHlRmlqAcAAAAAElFTkSuQmCC">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-<style>
-:root{color-scheme:light dark;--bg:light-dark(#ffffff,#000000);--ink:light-dark(#0a0a0a,#f5f5f5);--soft:light-dark(#6e6e73,#a1a1a6);--line:light-dark(#e8e8ed,#2a2a2c);--tint:light-dark(#f5f5f7,#111113);--g:linear-gradient(100deg,#9C3418,#E0763C 55%,#F4DC8C)}
-:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
-*{box-sizing:border-box;min-width:0}
-html{scroll-behavior:smooth;scroll-padding-top:64px}
-body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.5 Inter,-apple-system,"Helvetica Neue",Arial,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
-a{color:inherit;text-decoration:none}
-.wrap{max-width:1080px;margin:0 auto;padding:0 max(24px,env(safe-area-inset-left,0px))}
-header{position:sticky;top:0;z-index:10;background:color-mix(in srgb,var(--bg) 82%,transparent);backdrop-filter:saturate(180%) blur(18px);-webkit-backdrop-filter:saturate(180%) blur(18px);border-bottom:1px solid var(--line)}
-header .wrap{height:52px;display:flex;align-items:center;justify-content:space-between;gap:16px}
-.logo{display:flex;align-items:center;gap:8px;font-weight:600;font-size:19px;letter-spacing:-.02em}
-nav{display:flex;align-items:center;gap:26px;font-size:13px}
-nav a{color:var(--soft)}nav a:hover{color:var(--ink)}
-nav .cta{color:var(--bg);background:var(--ink);padding:7px 14px;border-radius:999px;font-weight:500}
-nav .cta:hover{color:var(--bg);opacity:.85}
-@media(max-width:560px){nav .hide{display:none}}
-section{padding:120px 0}
-.hero{text-align:center;padding:96px 0 40px}
-.eyebrow{font-size:19px;font-weight:600;margin:0 0 10px;background:var(--g);-webkit-background-clip:text;background-clip:text;color:transparent;display:inline-block}
-h1{font-size:clamp(44px,8vw,88px);line-height:1.02;letter-spacing:-.045em;font-weight:700;margin:0}
-h2{font-size:clamp(36px,5.5vw,60px);line-height:1.05;letter-spacing:-.04em;font-weight:700;margin:0}
-.sub{font-size:clamp(19px,2.3vw,24px);line-height:1.35;color:var(--soft);max-width:640px;margin:22px auto 0;letter-spacing:-.01em}
-.links{display:flex;gap:14px 30px;justify-content:center;flex-wrap:wrap;margin-top:32px;font-size:18px}
-.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 26px;border-radius:999px;background:var(--ink);color:var(--bg);font-weight:500}
-.btn:hover{opacity:.85}
-.more{display:inline-flex;align-items:center;min-height:48px;color:#B9501F;font-weight:500}
-.more:hover{text-decoration:underline}
-.more::after{content:"›";margin-left:6px;font-size:22px;line-height:1}
-.stage{margin:56px auto 0;max-width:980px}
-.stage svg{width:100%;height:auto;display:block}
-.cap{font-size:13px;color:var(--soft);text-align:center;margin-top:10px}
-.center{text-align:center}
-.center .sub{margin-top:18px}
-.three{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:56px 40px;margin-top:80px}
-.three h3{font-size:24px;line-height:1.2;letter-spacing:-.025em;margin:20px 0 10px;font-weight:600}
-.three p{margin:0;color:var(--soft)}
-.ico{width:52px;height:52px}
-.fl{fill:light-dark(#f2f2f4,#1c1c1e)}.fr{fill:light-dark(#e3e3e8,#2c2c2e)}
-@media(max-width:820px){.three{grid-template-columns:minmax(0,1fr);gap:48px;text-align:center}.ico{margin:0 auto;display:block}}
-.tint{background:var(--tint)}
-.big{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;margin-top:72px}
-.big div{background:var(--bg);border-radius:28px;padding:40px 32px}
-.big b{display:block;white-space:nowrap;font-size:clamp(40px,5vw,56px);letter-spacing:-.045em;line-height:1;background:var(--g);-webkit-background-clip:text;background-clip:text;color:transparent}
-.big span{display:block;margin-top:14px;color:var(--soft)}
-@media(max-width:820px){.big{grid-template-columns:minmax(0,1fr)}}
-form{max-width:560px;margin:56px auto 0;display:grid;gap:14px;text-align:left}
-.row{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
-@media(max-width:560px){.row{grid-template-columns:minmax(0,1fr)}}
-label{display:grid;gap:6px;font-size:13px;color:var(--soft)}
-input,select{font:inherit;font-size:16px;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:14px;min-height:52px;padding:0 16px;width:100%}
-input:focus,select:focus{outline:none;border-color:var(--ink);box-shadow:0 0 0 4px color-mix(in srgb,var(--ink) 10%,transparent)}
-button{font:inherit;font-size:17px;font-weight:500;min-height:52px;border:0;border-radius:999px;background:var(--ink);color:var(--bg);cursor:pointer;margin-top:8px}
-button:hover{opacity:.85}
-button:focus-visible,a:focus-visible{outline:2px solid #E0763C;outline-offset:3px}
-.note{font-size:13px;color:var(--soft);text-align:center;margin:4px 0 0}
-#done{display:none;max-width:560px;margin:56px auto 0;text-align:center}
-#done p{color:var(--soft)}
-#done .mail{font-weight:600;color:var(--ink)}
-footer{border-top:1px solid var(--line);padding:28px 0 40px;font-size:13px;color:var(--soft)}
-footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;align-items:center}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
-</style>
+<title>Parsl Ops: facility management for organisations that run many buildings</title>
+<meta name="description" content="Parsl Ops brings faults, jobs, vendors and diesel across all your sites into one place. Built in Lagos for facility teams and FM firms. Early access opens February 2027.">
+<meta property="og:title" content="Parsl Ops: every building, one place">
+<meta property="og:description" content="Faults, jobs, vendors and diesel across all your sites, seen and settled from a single view. Early access opens February 2027.">
+<meta property="og:url" content="https://parsl.app">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#ffffff">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/site.css">
 </head>
 <body>
 
 <header><div class="wrap">
-<a class="logo" href="#top" aria-label="Parsl home">
-<svg width="22" height="22" viewBox="0 0 40 40" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="2.4"><path d="M20 3c10 0 17 7 17 16.5S30 37 19.5 37 3 30 3 20.5 10 3 20 3z"/><path d="M20.5 10c6 0 10.5 4 10.5 10s-4.5 10-10.5 10S10 26 10 20.5 14.5 10 20.5 10z"/><path d="M21 16.5c2.4 0 4 1.6 4 3.8s-1.6 3.8-4 3.8-4-1.6-4-3.8 1.6-3.8 4-3.8z"/></g></svg>
-Parsl</a>
+<a class="logo" href="/" aria-label="Parsl home"><img src="/logo.svg" alt="Parsl" width="72" height="24"></a>
 <nav aria-label="Main">
 <a class="hide" href="#ops">Parsl Ops</a>
 <a class="hide" href="#pilot">Early access</a>
@@ -104,7 +45,7 @@ Parsl</a>
 <path d="M160 315 600 535M270 260 710 480M380 205 820 425M600 205 160 425M710 260 270 480M820 315 380 535"/>
 </g>
 <g id="bld" stroke="var(--ink)" stroke-width="1.6" stroke-linejoin="round"></g>
-<g font-size="13" font-family="Inter,Arial,sans-serif">
+<g font-size="13" font-family="Inter,-apple-system,Arial,sans-serif">
 <g transform="translate(610 92)"><rect width="204" height="54" rx="14" fill="var(--bg)" stroke="var(--line)"/><circle cx="20" cy="27" r="5" fill="url(#acc)"/><text x="34" y="23" fill="var(--ink)" font-weight="600">Generator not starting</text><text x="34" y="40" fill="var(--soft)">Assigned, due in 2 hours</text></g>
 <g transform="translate(110 150)"><rect width="194" height="54" rx="14" fill="var(--bg)" stroke="var(--line)"/><circle cx="20" cy="27" r="5" fill="var(--ink)"/><text x="34" y="23" fill="var(--ink)" font-weight="600">Lift sensor replaced</text><text x="34" y="40" fill="var(--soft)">Closed with photo proof</text></g>
 <g transform="translate(700 420)"><rect width="180" height="54" rx="14" fill="var(--bg)" stroke="var(--line)"/><circle cx="20" cy="27" r="5" fill="var(--soft)"/><text x="34" y="23" fill="var(--ink)" font-weight="600">Diesel, 1,000 litres</text><text x="34" y="40" fill="var(--soft)">Gauge photo logged</text></g>
@@ -118,7 +59,7 @@ Parsl</a>
 <h2>Simple for the team.<br>Clear for management.</h2>
 <p class="sub">Built for organisations and FM firms that look after many buildings, and for everyone who keeps them running.</p>
 <div class="three">
-<div><svg class="ico" viewBox="0 0 52 52" aria-hidden="true"><rect x="13" y="4" width="26" height="44" rx="6" fill="none" stroke="currentColor" stroke-width="2.4"/><circle cx="26" cy="22" r="6" fill="url(#acc2)"/><defs><linearGradient id="acc2" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#9C3418"/><stop offset="1" stop-color="#F4DC8C"/></linearGradient></defs></svg><h3>Report in seconds.</h3><p>Anyone on site sends a fault with a photo, the way they would on WhatsApp. It becomes a clear job with a site and a priority.</p></div>
+<div><svg class="ico" viewBox="0 0 52 52" aria-hidden="true"><defs><linearGradient id="acc2" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#9C3418"/><stop offset="1" stop-color="#F4DC8C"/></linearGradient></defs><rect x="13" y="4" width="26" height="44" rx="6" fill="none" stroke="currentColor" stroke-width="2.4"/><circle cx="26" cy="22" r="6" fill="url(#acc2)"/></svg><h3>Report in seconds.</h3><p>Anyone on site sends a fault with a photo, the way they would on WhatsApp. It becomes a clear job with a site and a priority.</p></div>
 <div><svg class="ico" viewBox="0 0 52 52" aria-hidden="true"><rect x="6" y="10" width="40" height="32" rx="6" fill="none" stroke="currentColor" stroke-width="2.4"/><path d="M15 27l7 7 15-15" fill="none" stroke="url(#acc2)" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/></svg><h3>Close with proof.</h3><p>Every job ends with photos, parts and sign-off, not a message that says "done". It works offline, even in the plant room.</p></div>
 <div><svg class="ico" viewBox="0 0 52 52" aria-hidden="true"><path d="M26 5c8 10 14 18 14 26a14 14 0 0 1-28 0c0-8 6-16 14-26z" fill="none" stroke="currentColor" stroke-width="2.4"/><path d="M19 32a7 7 0 0 0 7 7" fill="none" stroke="url(#acc2)" stroke-width="3.2" stroke-linecap="round"/></svg><h3>Know your diesel.</h3><p>Deliveries, tank readings and generator hours together, so gaps show up during the month, not after it.</p></div>
 </div>
@@ -139,31 +80,30 @@ Parsl</a>
 <p class="sub">Tell us a little about your buildings. Someone from Parsl will reply to you personally.</p>
 <form id="f" novalidate>
 <div class="row">
-<label>Full name<input id="name" name="name" autocomplete="name" required></label>
-<label>Organisation<input id="org" name="org" autocomplete="organization" required></label>
+<label>Full name<input id="name" name="name" autocomplete="name" maxlength="120" required></label>
+<label>Organisation<input id="org" name="org" autocomplete="organization" maxlength="160" required></label>
 </div>
 <div class="row">
-<label>Your role<input id="role" name="role" autocomplete="organization-title" placeholder="Head of Facilities"></label>
+<label>Your role<input id="role" name="role" autocomplete="organization-title" maxlength="120" placeholder="Head of Facilities"></label>
 <label>Number of buildings<select id="sites" name="sites"><option value="">Choose</option><option>1 to 5</option><option>6 to 20</option><option>21 to 50</option><option>More than 50</option></select></label>
 </div>
-<label>Work email or WhatsApp number<input id="contact" name="contact" required></label>
-<button type="submit">Request early access</button>
+<label>Work email or WhatsApp number<input id="contact" name="contact" maxlength="160" required></label>
+<input class="hp" tabindex="-1" autocomplete="off" name="company_website" id="company_website" aria-hidden="true">
+<label class="check"><input type="checkbox" id="consent" required> <span>I agree that Parsl may contact me about early access, as set out in the <a href="/privacy">privacy notice</a>.</span></label>
+<button type="submit" id="go">Request early access</button>
 <p class="note" id="err" role="alert"></p>
-<p style="font-size:13px;color:var(--soft);margin:0">We will only use these details to reply to you about early access.</p>
 </form>
 <div id="done" role="status">
-<h3 style="font-size:28px;letter-spacing:-.03em;margin:0">Almost there.</h3>
-<p>Send your request to <span class="mail">theparslapp@gmail.com</span> and we will reply personally.</p>
-<a class="btn" id="mail" href="#">Send by email</a>
-<p><a class="more" href="#access" id="again">Edit your details</a></p>
+<h3>Thank you. We have your request.</h3>
+<p>Someone from Parsl will reach out personally, usually within two working days.</p>
 </div>
 </div></section>
 
 </main>
 
 <footer><div class="wrap">
-<span>© 2026 Parsl</span>
-<span>theparslapp@gmail.com</span>
+<span>© 2026 Parsl. Lagos, Nigeria.</span>
+<span class="fl"><a href="/privacy">Privacy</a><a href="/terms">Terms</a><a href="mailto:theparslapp@gmail.com">theparslapp@gmail.com</a></span>
 </div></footer>
 
 <script>
@@ -174,44 +114,34 @@ const iso=(x,y,z)=>[490+(x-y)*S*1.6,150+(x+y)*S*0.8-z];
 const pts=a=>a.map(p=>p.join(',')).join(' ');
 const B=[[1.2,0.6,1.8,1.8,120],[5.6,0.6,1.8,1.8,90],[0.6,5.4,1.8,1.8,70],[3.4,3,2.2,2.2,250],[7.2,4.2,1.8,1.8,110],[4.4,7.2,1.8,1.8,80]];
 let h='';
-B.sort((a,b)=>(a[0]+a[1])-(b[0]+b[1])).forEach(([x,y,w,d,z],i)=>{
+B.sort((a,b)=>(a[0]+a[1])-(b[0]+b[1])).forEach(([x,y,w,d,z])=>{
  const t=[iso(x,y,z),iso(x+w,y,z),iso(x+w,y+d,z),iso(x,y+d,z)];
  const L=[iso(x,y+d,0),iso(x+w,y+d,0),iso(x+w,y+d,z),iso(x,y+d,z)];
  const R=[iso(x+w,y,0),iso(x+w,y+d,0),iso(x+w,y+d,z),iso(x+w,y,z)];
  const sh=[iso(x+w,y,0),iso(x+w+1.2,y+.6,0),iso(x+w+1.2,y+d+.6,0),iso(x+w,y+d,0)];
  h+=`<polygon points="${pts(sh)}" fill="var(--line)" stroke="none" opacity=".7"/>`;
- h+=`<polygon points="${pts(L)}" class="fl"/><polygon points="${pts(R)}" class="fr"/><polygon points="${pts(t)}" fill="var(--bg)"/>`;
+ h+=`<polygon points="${pts(L)}" class="fll"/><polygon points="${pts(R)}" class="frr"/><polygon points="${pts(t)}" fill="var(--bg)"/>`;
  for(let f=26;f<z-6;f+=26){const a=iso(x,y+d,f),b=iso(x+w,y+d,f),c=iso(x+w,y,f);h+=`<polyline points="${pts([a,b,c])}" fill="none" stroke-width=".8" opacity=".35"/>`}
  if(z===250){const lo=150,hi=176;h+=`<polygon points="${pts([iso(x,y+d,lo),iso(x+w,y+d,lo),iso(x+w,y+d,hi),iso(x,y+d,hi)])}" fill="url(#acc)"/><polygon points="${pts([iso(x+w,y,lo),iso(x+w,y+d,lo),iso(x+w,y+d,hi),iso(x+w,y,hi)])}" fill="url(#acc)" opacity=".85"/>`}
 });
 svg.innerHTML=h;
 
-const f=document.getElementById('f'),done=document.getElementById('done'),err=document.getElementById('err'),mail=document.getElementById('mail');
+const f=document.getElementById('f'),done=document.getElementById('done'),err=document.getElementById('err'),go=document.getElementById('go');
 const val=id=>document.getElementById(id).value.trim();
 f.addEventListener('submit',async e=>{
  e.preventDefault();
  if(!val('name')||!val('org')||!val('contact')){err.textContent='Please add your name, organisation and a way to reach you.';return}
- err.textContent='';
- const body=`Name: ${val('name')}\nOrganisation: ${val('org')}\nRole: ${val('role')}\nBuildings: ${val('sites')}\nContact: ${val('contact')}`;
- mail.href='mailto:theparslapp@gmail.com?subject='+encodeURIComponent('Parsl Ops early access: '+val('org'))+'&body='+encodeURIComponent(body);
- const btn=f.querySelector('button');
- btn.disabled=true;btn.textContent='Sending...';
- let sent=false;
+ if(!document.getElementById('consent').checked){err.textContent='Please tick the box so we can contact you.';return}
+ err.textContent='';go.disabled=true;go.textContent='Sending…';
  try{
-  const r=await fetch('https://formsubmit.co/ajax/theparslapp@gmail.com',{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},
-   body:JSON.stringify({_subject:'Parsl Ops early access: '+val('org'),Name:val('name'),Organisation:val('org'),Role:val('role'),Buildings:val('sites'),Contact:val('contact')})});
-  const d=await r.json();sent=r.ok&&String(d.success)==='true';
- }catch{}
- btn.disabled=false;btn.textContent='Request early access';
- if(sent){
-  done.querySelector('h3').textContent='Request received.';
-  done.querySelector('p').textContent='Thank you. Someone from Parsl will reply to you personally.';
-  mail.style.display='none';document.getElementById('again').style.display='none';
-  f.reset();
+  const r=await fetch('/api/early-access',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({name:val('name'),org:val('org'),role:val('role'),sites:val('sites'),contact:val('contact'),company_website:val('company_website'),consent:true,page:location.href})});
+  if(!r.ok)throw new Error('bad');
+  f.style.display='none';done.style.display='block';
+ }catch(_){
+  err.innerHTML='Something went wrong on our side. Please email <a href="mailto:theparslapp@gmail.com">theparslapp@gmail.com</a> and we will reply personally.';
+  go.disabled=false;go.textContent='Request early access';
  }
- f.style.display='none';done.style.display='block';
 });
-document.getElementById('again').addEventListener('click',()=>{done.style.display='none';f.style.display='grid'});
 }
 </script>
 </body>
